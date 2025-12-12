@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"/>
+<title>ApplyPort Main Panel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<style>
+:root{
+  --bg:#0c1f17;
+  --card:#0f2f24;
+  --text:#eafff8;
+  --muted:#b6efe0;
+  --brand:#22e0a3;   /* روشن‌تر */
+  --brand2:#16c79a;  /* روشن‌تر */
+  --border:#1e6f58;
+  --shadow:0 18px 45px rgba(0,0,0,.45);
+  --radius:22px;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: system-ui,-apple-system,Segoe UI,Roboto,Arial;
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #1a5a46 0%, var(--bg) 60%);
+  color:var(--text);
+}
+header{
+  padding:42px 20px 28px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:14px;
+}
+.logo-wrap{
+  background:linear-gradient(180deg,#134a3a,#0e3026);
+  border:1px solid var(--border);
+  border-radius:26px;
+  padding:22px 30px;
+  box-shadow:var(--shadow);
+}
+.logo-wrap img{
+  height:52px;
+  display:block;
+  filter: drop-shadow(0 10px 20px rgba(34,224,163,.45));
+}
+header h1{
+  margin:0;
+  font-size:26px;
+}
+header p{
+  margin:0;
+  font-size:14px;
+  color:var(--muted);
+}
+main{
+  max-width:1100px;
+  margin:10px auto 56px;
+  padding:0 16px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:22px;
+}
+.card{
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,0)),
+    linear-gradient(180deg,#14503f,#0f3329);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:28px 26px;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+.card h2{margin:0;font-size:22px}
+.card p{margin:0;color:var(--muted);font-size:14px;line-height:1.9}
+.btn{
+  margin-top:auto;
+  align-self:flex-start;
+  border-radius:999px;
+  border:0;
+  padding:14px 24px;
+  font-size:15px;
+  font-weight:900;
+  color:#053326;
+  background:linear-gradient(90deg,var(--brand),var(--brand2));
+  cursor:pointer;
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  box-shadow:0 16px 36px rgba(34,224,163,.55);
+}
+.btn:hover{filter:brightness(1.08)}
+footer{
+  text-align:center;
+  color:#8fead3;
+  font-size:12px;
+  opacity:.9;
+  padding-bottom:26px;
+}
+@media(max-width:900px){
+  main{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-wrap">
+    <img src="logo.png" alt="ApplyPort"/>
+  </div>
+  <h1>ApplyPort Main Panel</h1>
+  <p>مرکز دسترسی تیم Adviser و Marketing</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Adviser Panel</h2>
+    <p>مدیریت لیدها و ثبت تماس‌ها توسط Adviserها.</p>
+    <a class="btn" href="https://applyport.github.io/adviser/" target="_blank" rel="noopener">
+      ورود به Adviser
+    </a>
+  </section>
+
+  <section class="card">
+    <h2>Marketing Panel</h2>
+    <p>مدیریت کمپین‌ها و ابزارهای مارکتینگ ApplyPort.</p>
+    <a class="btn" href="https://mohamadaminsalami5-svg.github.io/applyport-marketing/" target="_blank" rel="noopener">
+      ورود به Marketing
+    </a>
+  </section>
+</main>
+
+<footer>© ApplyPort</footer>
+
+</body>
+</html>
